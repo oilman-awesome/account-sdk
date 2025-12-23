@@ -48,4 +48,11 @@ out/
 examples/testapp/out/
 examples/testapp/.next/
 
+# Local environment files
+.env
+.env.local
+
+# Generated environment files
+.env.generated
+
 /**/tsconfig.tsbuildinfo
